@@ -165,6 +165,7 @@ To save the world from creating user accounts and installing software applicatio
 * [nitrome](https://www.nitrome.com/) - Collection of free pixelart games. New games doesn't require flash.
 * [Orion](https://orion.lukasbach.com/) - Board/puzzle game. Cleverly combine tiles from bags to fill up the board.
 * [Gidd.io](https://gidd.io/) - Collection of classic games like UNO, Yatzy, Scattergories and GeoGuess.
+* [Neon Pong](https://raw.githack.com/weixiaoa123/pong-game/main/index.html) - Lightweight neon Pong playable instantly in the browser without an account; supports keyboard, mouse, and touch controls.
 
 ### Graphics, Image and Design
 
